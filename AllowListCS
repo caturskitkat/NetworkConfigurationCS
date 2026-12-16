@@ -17,6 +17,8 @@
 #end
 #EdLink
 @@||app-measurement.com^$important
+
+#AI EDITION
 ! =========================================================
 ! 1. TAILSCALE CORE, RELAY (DERP), & MAGICDNS
 ! =========================================================
@@ -41,7 +43,6 @@
 @@||cfargotunnel.com^$important
 @@||argotunnel.com^$important
 
-#AI EDITION
 ! =========================================================
 ! 3. CLOUDFLARE DNS, TIME SYNC, CDN, & CHALLENGE
 ! =========================================================
