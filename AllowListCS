@@ -17,3 +17,54 @@
 #end
 #EdLink
 @@||app-measurement.com^$important
+! =========================================================
+! 1. TAILSCALE CORE, RELAY (DERP), & MAGICDNS
+! =========================================================
+@@||tailscale.com^$important
+@@||tailscale.io^$important
+@@||ts.net^$important
+@@||tailscale.org^$important
+
+! =========================================================
+! 2. CLOUDFLARE WARP / WARP+ DAEMON & ZERO TRUST
+! =========================================================
+! Daemon internal probe (mencakup connectivity-check.warp-svc)
+@@||warp-svc^$important
+! Endpoint registrasi, WireGuard/MASQUE, & koneksi WARP+
+@@||cloudflareclient.com^$important
+! Captive portal & connectivity check milik WARP
+@@||cloudflarecp.com^$important
+@@||cloudflareok.com^$important
+! Portal & autentikasi Zero Trust / Tunnel
+@@||cloudflareportal.com^$important
+@@||cloudflareaccess.com^$important
+@@||cfargotunnel.com^$important
+@@||argotunnel.com^$important
+
+#AI EDITION
+! =========================================================
+! 3. CLOUDFLARE DNS, TIME SYNC, CDN, & CHALLENGE
+! =========================================================
+! Mencakup dash, platform.dash, a.nel, cdn-cgi/trace, & Turnstile/Captcha
+@@||cloudflare.com^$important
+! DNS-over-HTTPS (DoH) & DNS-over-TLS (DoT)
+@@||cloudflare-dns.com^$important
+@@||one.one.one.one^$important
+! Sinkronisasi waktu NTP/NTS (krusial untuk validasi sertifikat TLS)
+@@||time.cloudflare.com^$important
+! Encrypted Client Hello (ECH) & CDN inti
+@@||cloudflare-ech.com^$important
+@@||cdnjs.cloudflare.com^$important
+! Pemutar video Cloudflare Stream (mencakup embed.cloudflarestream.com)
+@@||cloudflarestream.com^$important
+
+! =========================================================
+! 4. OS CONNECTIVITY & CAPTIVE PORTAL CHECK
+! (Mencegah status "No Internet" / tanda seru Wi-Fi di Windows, macOS, & HP)
+! =========================================================
+@@||msftconnecttest.com^$important
+@@||msftncsi.com^$important
+@@||captive.apple.com^$important
+@@||connectivitycheck.gstatic.com^$important
+@@||clients3.google.com^$important
+#END
