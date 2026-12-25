@@ -1,1 +1,1 @@
-Based On HaGeZi with personal configuration
+Personal Configuration
