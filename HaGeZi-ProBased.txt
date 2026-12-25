@@ -12499,7 +12499,6 @@ ps-us.amazon-adsystem.com
 rcm-eu.amazon-adsystem.com
 rcm-fe.amazon-adsystem.com
 rcm-na.amazon-adsystem.com
-s.amazon-adsystem.com
 s-fe.amazon-adsystem.com
 sponsored-ads-eu.amazon-adsystem.com
 sponsored-ads-eu-south-2.amazon-adsystem.com
