@@ -1,0 +1,109 @@
+##SuperAdBlockTest
+#Based ON https://superadblocktest.com/
+#Email Marketing
+list-manage.com
+track.hubspot.com
+munchkin.marketo.net
+click.mailchimp.com
+
+#Live Chat Trackers
+widget.intercom.io
+js.driftt.com
+
+#Lifecycle Messaging
+sdk.iad-01.braze.com
+cdn.onesignal.com
+api.onesignal.com
+static.klaviyo.com
+a.klaviyo.com
+customer.io
+track.customer.io
+
+#OneTrust
+cdn.cookielaw.org
+geolocation.onetrust.com
+privacyportal.onetrust.com
+
+#Cookiebot
+consent.cookiebot.com
+consentcdn.cookiebot.com
+cookiebot.com
+
+#TrustArc
+consent.trustarc.com
+
+#Privacy Management
+sdk.privacy-center.org
+cdn.privacy-mgmt.com
+
+#Usercentrics
+app.usercentrics.eu
+cmp.usercentrics.eu
+
+#InMobi Consent
+cmp.inmobi.com
+
+#Sourcepoint
+sourcepoint.mgr.consensu.org
+
+#Osano
+cmp.osano.com
+
+#Google Funding Choices
+fundingchoicesmessages.google.com
+
+#Optimizely
+cdn.optimizely.com
+logx.optimizely.com
+api.optimizely.com
+
+#Dynamic Yield
+cdn.dynamicyield.com
+st.dynamicyield.com
+
+#LaunchDarkly
+events.launchdarkly.com
+clientstream.launchdarkly.com
+
+#Commission Junction
+www.anrdoezrs.net
+www.dpbolvw.net
+www.tkqlhce.com
+
+#ShareASale
+shareasale.com
+
+#Rakuten Advertising
+click.linksynergy.com
+ad.linksynergy.com
+track.linksynergy.com
+
+#Impact
+d.impactradius-event.com
+
+#Awin
+www.awin1.com
+zenaps.com
+prf.hn
+
+#PartnerStack
+partnerstack.com
+api.partnerstack.com
+
+#Refersion
+refersion.com
+
+#Pepperjam
+t.pepperjamnetwork.com
+
+#Skimlinks
+s.skimresources.com
+t.skimresources.com
+go.skimresources.com
+redirector.skimresources.com
+go.redirectingat.com
+
+#Viglink / Sovrn
+redirect.viglink.com
+cdn.viglink.com
+api.viglink.com
