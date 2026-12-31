@@ -110,12 +110,20 @@ api.viglink.com
 
 #Google Ads
 googleadservices.com
+tpc.googlesyndication.com
+googleads.g.doubleclick.net
+googleads4.g.doubleclick.net
+adclick.g.doubleclick.net
+cm.g.doubleclick.net
+pubads.g.doubleclick.net
+securepubads.g.doubleclick.net
 
 #Criteo
 static.criteo.net
 dis.criteo.com
 gum.criteo.com
 sslwidget.criteo.com
+bidder.criteo.com
 
 #Taboola
 cdn.taboola.com
@@ -138,6 +146,8 @@ api.vungle.com
 
 #Index Exchange
 cdn.indexexchange.com
+as.casalemedia.com
+htlb.casalemedia.com
 
 #Mobile Ad Networks
 live.chartboost.com
@@ -145,6 +155,7 @@ init.supersonicads.com
 api.fyber.com
 inmobi.com
 outcome-ssp.supersonicads.com
+ironsource.mobi
 
 #YouTube
 s.youtube.com
@@ -203,6 +214,12 @@ sync.mathtag.com
 pixel.mathtag.com
 sync-tm.everesttech.net
 prod.uidapi.com
+bcp.crwdcntrl.net
+tags.crwdcntrl.net
+ad.crwdcntrl.net
+sync.crwdcntrl.net
+idsync.rlcdn.com
+api.rlcdn.com
 
 #AppsFlyer
 app.appsflyer.com
@@ -260,6 +277,7 @@ xp.apple.com
 
 #LG Telemetry
 ngfts.lge.com
+us.info.lgsmartad.com
 
 #Microsoft Telemetry
 browser.events.data.msn.com
@@ -269,7 +287,77 @@ firebase-settings.crashlytics.com
 
 #Google Video Ads
 dai.google.com
+pubads.g.doubleclick.net/gampad/ads
+securepubads.g.doubleclick.net/gampad/ads
+googleads.g.doubleclick.net/pagead/ads
 
 #JW Player
 ssl.p.jwpcdn.com
 prd.jwpltx.com
+
+#Amazon Ads
+c.amazon-adsystem.com
+
+#MGID
+cdn.mgid.com
+servicer.mgid.com
+
+#AppNexus / Xandr
+ib.adnxs.com
+secure.adnxs.com
+acdn.adnxs.com
+prebid.adnxs.com
+sin3-ib.adnxs.com
+
+#PubMatic
+ads.pubmatic.com
+image6.pubmatic.com
+hbopenbid.pubmatic.com
+simage2.pubmatic.com
+
+#OpenX
+us-ads.openx.net
+rtb.openx.net
+u.openx.net
+
+#Rubicon Project
+rubiconproject.com
+
+#The Trade Desk
+match.adsrvr.org
+
+#TripleLift
+eb2.3lift.com
+tlx.3lift.com
+
+#Sonobi
+apex.go.sonobi.com
+
+#Teads
+a.teads.tv
+cdn.teads.tv
+
+#Kargo
+cdn.kargo.com
+sync.kargo.com
+
+#AdRoll
+d.adroll.com
+s.adroll.com
+
+#DoubleVerify
+doubleverify.com
+
+#FreeWheel
+mssl.fwmrm.net
+
+#Connatix
+cd.connatix.com
+capi.connatix.com
+vid.connatix.com
+
+#Innovid
+s.innovid.com
+
+#Tremor Video
+ads.tremorhub.com
