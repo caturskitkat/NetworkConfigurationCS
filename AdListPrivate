@@ -1,115 +1,32 @@
 ##SuperAdBlockTest
-#Based ON https://superadblocktest.com/
+#Based ON https://superadblocktest.com/ (Clean DNS Version)
+
 #Email Marketing
-list-manage.com
 track.hubspot.com
 munchkin.marketo.net
-click.mailchimp.com
-
-#Live Chat Trackers
-widget.intercom.io
-js.driftt.com
 
 #Lifecycle Messaging
 sdk.iad-01.braze.com
-cdn.onesignal.com
-api.onesignal.com
 static.klaviyo.com
 a.klaviyo.com
-customer.io
 track.customer.io
 
-#OneTrust
-cdn.cookielaw.org
-geolocation.onetrust.com
-privacyportal.onetrust.com
-
-#Cookiebot
-consent.cookiebot.com
-consentcdn.cookiebot.com
-cookiebot.com
-
-#TrustArc
-consent.trustarc.com
-
-#Privacy Management
-sdk.privacy-center.org
-cdn.privacy-mgmt.com
-
-#Usercentrics
-app.usercentrics.eu
-cmp.usercentrics.eu
-
-#InMobi Consent
-cmp.inmobi.com
-
-#Sourcepoint
-sourcepoint.mgr.consensu.org
-
-#Osano
-cmp.osano.com
-
-#Google Funding Choices
-fundingchoicesmessages.google.com
-
 #Optimizely
-cdn.optimizely.com
 logx.optimizely.com
 api.optimizely.com
 
-#Dynamic Yield
-cdn.dynamicyield.com
-st.dynamicyield.com
-
-#LaunchDarkly
-events.launchdarkly.com
-clientstream.launchdarkly.com
-
-#Commission Junction
-www.anrdoezrs.net
-www.dpbolvw.net
-www.tkqlhce.com
-
-#ShareASale
-shareasale.com
-
 #Rakuten Advertising
-click.linksynergy.com
 ad.linksynergy.com
 track.linksynergy.com
 
-#Impact
-d.impactradius-event.com
-
-#Awin
-www.awin1.com
-zenaps.com
-prf.hn
-
 #PartnerStack
-partnerstack.com
 api.partnerstack.com
 
-#Refersion
-refersion.com
-
-#Pepperjam
-t.pepperjamnetwork.com
-
-#Skimlinks
-s.skimresources.com
-t.skimresources.com
-go.skimresources.com
-redirector.skimresources.com
-go.redirectingat.com
-
 #Viglink / Sovrn
-redirect.viglink.com
 cdn.viglink.com
 api.viglink.com
 
 #Google Ads
-googleadservices.com
 tpc.googlesyndication.com
 googleads.g.doubleclick.net
 googleads4.g.doubleclick.net
@@ -136,34 +53,10 @@ log.outbrain.com
 widgets.outbrain.com
 odb.outbrain.com
 
-#AppLovin
-d.applovin.com
-rt.applovin.com
-ms.applovin.com
-
-#Vungle
-api.vungle.com
-
 #Index Exchange
 cdn.indexexchange.com
 as.casalemedia.com
 htlb.casalemedia.com
-
-#Mobile Ad Networks
-live.chartboost.com
-init.supersonicads.com
-api.fyber.com
-inmobi.com
-outcome-ssp.supersonicads.com
-ironsource.mobi
-
-#YouTube
-redirector.googlevideo.com
-
-#Google Tag Manager
-googletagmanager.com
-tagmanager.google.com
-www.googletagmanager.com
 
 #Microsoft Clarity
 s.clarity.ms
@@ -191,7 +84,6 @@ api.segment.io
 
 #Quantcast
 pixel.quantserve.com
-quantcast.com
 
 #Comscore
 sb.scorecardresearch.com
@@ -201,11 +93,7 @@ b.scorecardresearch.com
 eu.posthog.com
 us.i.posthog.com
 
-#RudderStack
-rudderstack.com
-
 #Behavioral Analytics
-siftscience.com
 cdn.permutive.com
 
 #Identity Tracking
@@ -220,20 +108,7 @@ sync.crwdcntrl.net
 idsync.rlcdn.com
 api.rlcdn.com
 
-#AppsFlyer
-app.appsflyer.com
-appsflyer.com
-
-#Adjust
-app.adjust.com
-adjust.com
-
-#Branch
-api2.branch.io
-bnc.lt
-
 #Kochava
-kochava.com
 control.kochava.com
 
 #Sentry
@@ -254,28 +129,16 @@ r.lr-ingest.com
 #Cryptominer
 www.coinimp.com
 
-#Facebook
-connect.facebook.net
-graph.facebook.com
-
-#Instagram
-graph.instagram.com
-i.instagram.com
-
 #LinkedIn
 snap.licdn.com
 
 #Twitter
 analytics.twitter.com
 
-#VK
-vk.com
-
 #Apple Telemetry
 xp.apple.com
 
 #LG Telemetry
-ngfts.lge.com
 us.info.lgsmartad.com
 
 #Microsoft Telemetry
@@ -284,14 +147,7 @@ browser.events.data.msn.com
 #Google Firebase
 firebase-settings.crashlytics.com
 
-#Google Video Ads
-dai.google.com
-pubads.g.doubleclick.net/gampad/ads
-securepubads.g.doubleclick.net/gampad/ads
-googleads.g.doubleclick.net/pagead/ads
-
 #JW Player
-ssl.p.jwpcdn.com
 prd.jwpltx.com
 
 #Amazon Ads
@@ -319,9 +175,6 @@ us-ads.openx.net
 rtb.openx.net
 u.openx.net
 
-#Rubicon Project
-rubiconproject.com
-
 #The Trade Desk
 match.adsrvr.org
 
@@ -343,12 +196,6 @@ sync.kargo.com
 #AdRoll
 d.adroll.com
 s.adroll.com
-
-#DoubleVerify
-doubleverify.com
-
-#FreeWheel
-mssl.fwmrm.net
 
 #Connatix
 cd.connatix.com
